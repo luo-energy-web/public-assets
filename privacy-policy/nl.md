@@ -54,7 +54,7 @@ Luo kan op afstand "Over-the-Air" (OTA) updates uitvoeren om de veiligheid, stab
 ## 7. Hoe lang bewaren wij jouw gegevens?
 
 * **Accountgegevens:** Zolang het account actief is of tot 10 jaar na beëindiging van de zakelijke relatie (wettelijke bewaarplicht voor facturatie aan partners).
-* **Technical data:** Zolang noodzakelijk voor het functioneren van de dienst.
+* **Technische gegevens:** Zolang noodzakelijk voor het functioneren van de dienst.
 * **Anonimisering:** Na beëindiging kunnen gegevens geanonimiseerd worden. Deze niet-herleidbare data worden onbeperkt gebruikt voor statistieken en productverbetering.
 
 ## 8. Beveiliging
